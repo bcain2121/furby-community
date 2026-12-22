@@ -1,0 +1,50 @@
+{
+  "name": "furby-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared Furby Pi runtime, server services, contracts and backend tooling.",
+  "type": "module",
+  "main": "src/index.ts",
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "scripts": {
+    "fixture:app": "node scripts/fixture-app.mjs",
+    "contracts:app": "node --import tsx/esm scripts/app-contracts.ts",
+    "build": "tsc --noEmit"
+  },
+  "keywords": [
+    "furby",
+    "telegram",
+    "pi-coding-agent",
+    "agent-skills"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@composio/core": "0.28.0",
+    "@earendil-works/pi-ai": "1.9.1",
+    "@earendil-works/pi-coding-agent": "1.9.1",
+    "@grammyjs/auto-retry": "^2.0.2",
+    "@mariozechner/gdcli": "0.1.1",
+    "@mariozechner/gmcli": "0.2.0",
+    "better-sqlite3": "^12.9.0",
+    "dotenv": "^17.3.1",
+    "google-auth-library": "10.9.1",
+    "grammy": "^1.41.1",
+    "sharp": "0.35.5",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.13.3",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "googleapis-common": {
+      "gaxios": "7.3.1"
+    }
+  }
+}

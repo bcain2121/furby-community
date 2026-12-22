@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "shapes": [
+    {
+      "id": "apple",
+      "label": "Apple",
+      "group": "fruit",
+      "path": "M50 24 C25 8 10 32 15 56 C18 79 30 94 44 89 Q50 85 56 89 C72 95 87 73 87 49 C88 24 66 12 50 24 Z",
+      "leaf": "M51 20 Q53 3 73 9 Q70 24 51 20 Z",
+      "stem": "M48 25 Q45 15 51 8",
+      "detail": "M25 44 Q22 55 27 64",
+      "face": {
+        "x": 50,
+        "y": 53,
+        "scale": 1
+      }
+    },
+    {
+      "id": "pear",
+      "label": "Pear",
+      "group": "fruit",
+      "path": "M43 16 C29 27 40 34 28 47 C7 66 16 90 47 91 C83 94 95 68 73 48 C61 35 70 22 57 17 Q50 10 43 16 Z",
+      "leaf": "M56 16 Q61 3 77 8 Q72 21 56 16 Z",
+      "stem": "M49 16 L53 6",
+      "detail": "M27 61 Q23 70 31 78",
+      "face": {
+        "x": 50,
+        "y": 61,
+        "scale": 1
+      }
+    },
+    {
+      "id": "peach",
+      "label": "Peach",
+      "group": "fruit",
+      "path": "M50 27 C30 12 7 31 14 56 C17 76 37 88 50 94 C64 88 84 75 88 54 C92 29 69 12 50 27 Z",
+      "leaf": "M49 25 Q48 7 69 10 Q72 22 49 25 Z",
+      "stem": "M50 28 L47 13",
+      "detail": "M49 30 Q58 58 49 87",
+      "face": {
+        "x": 50,
+        "y": 53,
+        "scale": 1
+      }
+    },
+    {
+      "id": "orange",
+      "label": "Orange",
+      "group": "fruit",
+      "path": "M48 23 C16 21 9 45 15 66 C20 89 42 96 65 88 C91 79 92 49 80 34 Q67 19 48 23 Z",
+      "leaf": "M52 23 Q57 4 76 12 Q69 28 52 23 Z M49 23 Q30 20 33 10 Q51 8 49 23 Z",
+      "stem": "M50 25 L52 15",
+      "detail": "M24 47 L25 48 M26 65 L27 66 M70 76 L71 77",
+      "face": {
+        "x": 50,
+        "y": 53,
+        "scale": 1
+      }
+    },
+    {
+      "id": "lemon",
+      "label": "Lemon",
+      "group": "fruit",
+      "path": "M11 55 Q20 49 23 37 C34 15 70 14 82 37 Q85 47 94 50 Q86 56 82 69 C69 91 34 91 22 71 Q20 59 11 55 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M31 35 Q41 28 47 29",
+      "face": {
+        "x": 53,
+        "y": 55,
+        "scale": 1
+      }
+    },
+    {
+      "id": "lime",
+      "label": "Lime",
+      "group": "fruit",
+      "path": "M27 25 Q52 10 75 27 C94 41 88 72 69 84 Q50 98 29 83 C8 69 8 42 27 25 Z",
+      "leaf": "M55 20 Q59 2 77 9 Q76 26 55 20 Z",
+      "stem": "",
+      "detail": "M23 44 Q20 52 22 59",
+      "face": {
+        "x": 50,
+        "y": 53,
+        "scale": 1
+      }
+    },
+    {
+      "id": "strawberry",
+      "label": "Strawberry",
+      "group": "fruit",
+      "path": "M50 28 C29 13 9 31 16 51 C24 74 39 92 50 96 C62 91 78 72 85 49 C90 29 70 15 50 28 Z",
+      "leaf": "M50 29 L28 24 L39 18 L34 9 L50 18 L61 6 L61 21 L78 19 L67 30 L50 26 Z",
+      "stem": "",
+      "detail": "M28 44 L29 47 M72 44 L71 47 M27 62 L29 65 M72 62 L70 65 M42 79 L43 82 M59 79 L58 82",
+      "face": {
+        "x": 50,
+        "y": 52,
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "raspberry",
+      "label": "Raspberry",
+      "group": "fruit",
+      "path": "M33 23 Q44 13 52 23 Q67 15 73 30 Q89 32 85 47 Q98 60 84 69 Q86 86 70 85 Q62 100 50 90 Q35 99 28 84 Q11 84 15 68 Q2 57 15 46 Q11 29 33 23 Z",
+      "leaf": "M37 24 L32 13 L49 18 L56 8 L61 22 L75 20 L65 31 Z",
+      "stem": "",
+      "detail": "M20 45 Q27 51 29 44 M24 70 Q32 64 35 75 M63 79 Q66 66 79 68 M64 34 Q59 43 71 44",
+      "face": {
+        "x": 50,
+        "y": 53,
+        "scale": 1
+      }
+    },
+    {
+      "id": "blueberry",
+      "label": "Blueberry",
+      "group": "fruit",
+      "path": "M33 25 Q27 15 39 17 L49 11 L61 17 Q76 13 70 26 C96 38 95 71 78 84 C63 98 35 95 21 82 C4 63 10 36 33 25 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M33 25 L43 23 L49 30 L57 23 L70 26 M24 51 Q20 61 27 68",
+      "face": {
+        "x": 50,
+        "y": 59,
+        "scale": 1
+      }
+    },
+    {
+      "id": "cherry",
+      "label": "Cherries",
+      "group": "fruit",
+      "path": "M40 48 C12 30 3 58 13 77 C24 99 52 87 53 67 C57 89 83 99 93 77 C104 53 85 37 66 49 Q54 59 53 67 Q53 54 40 48 Z",
+      "leaf": "M54 22 Q67 4 86 18 Q73 30 54 22 Z",
+      "stem": "M31 48 Q37 19 55 13 Q57 32 74 49",
+      "detail": "M19 59 Q15 65 20 71 M78 57 Q84 57 86 63",
+      "face": {
+        "x": 51,
+        "y": 67,
+        "scale": 0.82
+      }
+    },
+    {
+      "id": "grape",
+      "label": "Grapes",
+      "group": "fruit",
+      "path": "M31 25 C14 19 9 40 23 48 C8 55 18 74 32 69 C26 84 43 94 51 84 C60 99 80 86 73 73 C91 76 99 57 83 49 C101 34 84 18 70 27 Q51 12 42 28 Q36 23 31 25 Z",
+      "leaf": "M50 24 Q52 7 76 10 L69 19 L78 25 L56 28 Z",
+      "stem": "M47 25 Q43 12 49 6",
+      "detail": "M25 49 Q34 44 38 50 M68 49 Q76 44 82 50 M31 76 L34 80 M70 77 L67 81",
+      "face": {
+        "x": 52,
+        "y": 57,
+        "scale": 0.85
+      }
+    },
+    {
+      "id": "watermelon",
+      "label": "Watermelon",
+      "group": "fruit",
+      "path": "M50 14 L94 77 Q51 105 6 77 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M11 76 Q50 99 89 76 M45 32 L44 35 M32 53 L31 56 M69 52 L70 55 M29 70 L28 73 M73 70 L74 73",
+      "face": {
+        "x": 50,
+        "y": 60,
+        "scale": 0.92
+      }
+    },
+    {
+      "id": "pineapple",
+      "label": "Pineapple",
+      "group": "fruit",
+      "path": "M29 34 Q49 22 71 34 C88 48 85 79 70 91 Q51 103 30 91 C11 78 14 47 29 34 Z",
+      "leaf": "M49 34 L29 14 L45 19 L46 2 L57 19 L72 7 L67 25 L83 22 L69 37 Z",
+      "stem": "",
+      "detail": "M24 47 L31 52 M25 67 L32 73 M33 84 L38 88 M73 47 L67 52 M75 68 L68 73 M67 84 L62 89",
+      "face": {
+        "x": 50,
+        "y": 61,
+        "scale": 0.95
+      }
+    },
+    {
+      "id": "banana",
+      "label": "Banana",
+      "group": "fruit",
+      "path": "M12 37 Q22 47 39 49 C64 52 78 31 77 16 L87 12 C101 44 83 80 53 86 C29 91 11 76 7 54 Q5 43 12 37 Z",
+      "leaf": "",
+      "stem": "M78 17 L75 8 L85 5 L89 15 Z M8 45 L3 40 L9 33 L16 41 Z",
+      "detail": "M18 61 Q36 90 73 63",
+      "face": {
+        "x": 48,
+        "y": 65,
+        "scale": 0.85
+      }
+    },
+    {
+      "id": "mango",
+      "label": "Mango",
+      "group": "fruit",
+      "path": "M68 15 C40 4 13 28 16 58 C19 93 61 103 79 77 C91 61 77 45 82 31 Q85 20 68 15 Z",
+      "leaf": "M70 17 Q78 4 93 10 Q88 26 76 24 Z",
+      "stem": "M74 20 L79 9",
+      "detail": "M26 46 Q20 63 34 76",
+      "face": {
+        "x": 49,
+        "y": 54,
+        "scale": 1
+      }
+    },
+    {
+      "id": "avocado",
+      "label": "Avocado",
+      "group": "fruit",
+      "path": "M44 11 Q29 22 24 43 C8 64 10 91 44 95 C79 100 96 76 79 50 Q68 34 64 20 Q58 7 44 11 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M33 69 C28 50 63 44 71 66 C79 88 36 95 33 69 Z",
+      "face": {
+        "x": 51,
+        "y": 39,
+        "scale": 0.78
+      }
+    },
+    {
+      "id": "coconut",
+      "label": "Coconut",
+      "group": "fruit",
+      "path": "M27 23 L36 18 L45 21 L56 16 L68 22 L75 23 C97 41 91 76 72 88 L61 92 L49 90 L37 94 L27 85 C9 75 9 40 27 23 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M24 39 Q17 58 26 74 M73 35 Q85 56 76 74 M27 82 Q51 95 74 82",
+      "face": {
+        "x": 51,
+        "y": 52,
+        "scale": 1
+      }
+    },
+    {
+      "id": "kiwi",
+      "label": "Kiwi",
+      "group": "fruit",
+      "path": "M64 15 C88 22 94 54 77 77 C60 102 25 98 13 73 C1 49 20 17 42 13 Q55 9 64 15 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M29 31 L31 34 M47 24 L48 28 M67 29 L65 33 M77 45 L73 46 M75 67 L71 65 M63 80 L61 76 M40 84 L41 80 M23 70 L27 68 M19 50 L23 51",
+      "face": {
+        "x": 49,
+        "y": 54,
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "carrot",
+      "label": "Carrot",
+      "group": "vegetable",
+      "path": "M32 27 Q48 19 67 29 C81 37 60 71 48 94 Q43 101 39 89 C25 63 17 37 32 27 Z",
+      "leaf": "M44 27 L25 13 L40 14 L38 2 L51 16 L65 6 L61 26 Z",
+      "stem": "",
+      "detail": "M27 42 L37 45 M64 53 L57 56 M37 68 L44 70",
+      "face": {
+        "x": 48,
+        "y": 49,
+        "scale": 0.85
+      }
+    },
+    {
+      "id": "tomato",
+      "label": "Tomato",
+      "group": "vegetable",
+      "path": "M48 27 C21 14 7 40 14 65 C21 92 40 96 50 91 C69 99 88 83 90 61 C95 35 73 14 48 27 Z",
+      "leaf": "M49 32 L29 24 L43 21 L38 9 L52 20 L65 11 L62 24 L78 26 L61 33 L51 27 Z",
+      "stem": "",
+      "detail": "M25 43 Q19 56 27 68",
+      "face": {
+        "x": 51,
+        "y": 58,
+        "scale": 1
+      }
+    },
+    {
+      "id": "pumpkin",
+      "label": "Pumpkin",
+      "group": "vegetable",
+      "path": "M27 29 Q38 17 50 26 Q65 17 77 31 C97 38 96 77 78 86 Q64 100 50 89 Q35 100 23 87 C3 75 5 39 27 29 Z",
+      "leaf": "",
+      "stem": "M46 28 Q38 11 48 5 L58 10 Q51 15 57 28 Z",
+      "detail": "M33 31 Q19 58 32 85 M68 31 Q83 57 68 86 M49 31 Q44 39 45 43 M52 77 L52 88",
+      "face": {
+        "x": 51,
+        "y": 56,
+        "scale": 0.95
+      }
+    },
+    {
+      "id": "eggplant",
+      "label": "Eggplant",
+      "group": "vegetable",
+      "path": "M56 24 C42 26 46 45 30 48 C7 52 4 78 23 90 C45 104 69 86 74 63 Q81 41 68 29 Z",
+      "leaf": "M56 29 L43 22 L55 16 L53 9 L65 17 L77 13 L74 27 L83 32 L66 37 Z",
+      "stem": "M63 18 Q63 8 72 5",
+      "detail": "M24 66 Q15 75 29 83",
+      "face": {
+        "x": 47,
+        "y": 65,
+        "scale": 1
+      }
+    },
+    {
+      "id": "bell-pepper",
+      "label": "Bell pepper",
+      "group": "vegetable",
+      "path": "M48 29 C31 13 12 28 15 49 C5 67 17 96 34 91 Q49 101 61 90 C83 98 92 74 84 53 C93 28 75 12 58 28 Z",
+      "leaf": "",
+      "stem": "M47 31 Q36 13 49 7 L61 11 Q50 15 56 30 Z",
+      "detail": "M31 34 Q22 51 28 62 M68 34 Q79 49 73 68 M49 76 L48 92",
+      "face": {
+        "x": 50,
+        "y": 55,
+        "scale": 0.95
+      }
+    },
+    {
+      "id": "chili",
+      "label": "Chili pepper",
+      "group": "vegetable",
+      "path": "M64 24 C43 23 50 44 35 62 Q22 75 7 78 Q24 100 52 84 C78 69 90 32 76 26 Z",
+      "leaf": "M60 27 L58 16 L70 18 L80 13 L83 27 L72 34 Z",
+      "stem": "M72 20 Q75 7 89 8",
+      "detail": "M51 70 Q65 57 68 45",
+      "face": {
+        "x": 59,
+        "y": 48,
+        "scale": 0.78
+      }
+    },
+    {
+      "id": "cucumber",
+      "label": "Cucumber",
+      "group": "vegetable",
+      "path": "M39 15 C58 3 79 15 78 34 L70 78 C68 99 42 104 28 87 Q18 76 23 61 L29 29 Q29 20 39 15 Z",
+      "leaf": "",
+      "stem": "M54 15 L57 7",
+      "detail": "M39 24 L40 26 M66 36 L67 38 M30 59 L31 61 M58 84 L59 86",
+      "face": {
+        "x": 50,
+        "y": 51,
+        "scale": 0.88
+      }
+    },
+    {
+      "id": "zucchini",
+      "label": "Zucchini",
+      "group": "vegetable",
+      "path": "M42 21 L61 20 C76 24 78 42 71 56 L68 80 C66 101 36 102 29 82 L25 54 Q20 31 42 21 Z",
+      "leaf": "",
+      "stem": "M43 23 L40 9 L54 5 L61 21 Z",
+      "detail": "M36 29 Q31 43 35 51 M61 68 L58 86 M42 78 L44 88",
+      "face": {
+        "x": 49,
+        "y": 54,
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "broccoli",
+      "label": "Broccoli",
+      "group": "vegetable",
+      "path": "M25 35 C6 36 6 12 23 14 Q31 1 43 12 Q56 0 65 14 C83 4 96 23 83 36 Q99 45 81 55 L65 62 L67 91 Q49 104 34 91 L37 61 L21 55 Q7 51 13 39 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M36 61 L48 68 L64 61 M49 69 L49 91 M23 33 Q31 27 35 34 M60 27 Q68 23 72 30",
+      "face": {
+        "x": 49,
+        "y": 41,
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "cauliflower",
+      "label": "Cauliflower",
+      "group": "vegetable",
+      "path": "M23 33 Q11 18 29 14 Q40 1 50 12 Q65 0 73 17 C95 15 96 39 84 46 Q94 65 75 74 L69 92 Q49 103 30 91 L24 74 C7 68 7 48 23 42 Z",
+      "leaf": "M28 91 Q12 77 13 56 Q30 64 42 86 L50 94 L61 86 Q68 64 88 58 Q91 80 70 94 Z",
+      "stem": "",
+      "detail": "M29 35 Q37 27 42 35 M58 27 Q68 24 71 35",
+      "face": {
+        "x": 50,
+        "y": 49,
+        "scale": 1
+      }
+    },
+    {
+      "id": "cabbage",
+      "label": "Cabbage",
+      "group": "vegetable",
+      "path": "M28 20 Q47 7 65 17 C86 12 95 34 89 51 C101 75 79 94 61 90 Q44 102 27 91 C6 88 5 67 12 52 Q3 31 28 20 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M24 30 Q43 18 63 26 M14 52 Q28 45 32 64 Q38 83 51 92 M86 44 Q71 47 67 66 Q60 80 51 91 M26 79 Q19 67 18 60",
+      "face": {
+        "x": 50,
+        "y": 47,
+        "scale": 1
+      }
+    },
+    {
+      "id": "lettuce",
+      "label": "Lettuce",
+      "group": "vegetable",
+      "path": "M32 94 Q15 86 19 72 C0 67 8 46 17 42 C0 29 17 13 30 22 Q30 2 48 13 Q63 0 73 19 C93 11 103 34 86 44 Q103 59 85 72 Q90 88 72 94 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M49 91 Q40 74 45 61 M67 26 Q69 35 64 40 M24 38 Q23 46 31 51 M72 74 L60 84",
+      "face": {
+        "x": 51,
+        "y": 50,
+        "scale": 1
+      }
+    },
+    {
+      "id": "radish",
+      "label": "Radish",
+      "group": "vegetable",
+      "path": "M29 34 Q49 23 69 37 C86 51 72 75 56 85 L49 98 L44 85 C23 80 11 49 29 34 Z",
+      "leaf": "M42 35 Q20 22 28 6 Q42 12 45 31 Q42 9 55 3 Q69 14 55 33 Q65 12 79 19 Q81 36 58 38 Z",
+      "stem": "",
+      "detail": "M30 67 Q47 79 65 68",
+      "face": {
+        "x": 49,
+        "y": 52,
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "beet",
+      "label": "Beet",
+      "group": "vegetable",
+      "path": "M28 38 C11 53 22 77 44 86 Q42 95 53 98 L56 85 C79 78 90 57 76 42 Q53 26 28 38 Z",
+      "leaf": "M45 37 Q26 15 37 5 Q52 12 51 34 Q53 4 66 6 Q76 26 57 37 Z",
+      "stem": "",
+      "detail": "M27 60 Q29 73 40 77 M63 78 L69 73",
+      "face": {
+        "x": 51,
+        "y": 56,
+        "scale": 0.9
+      }
+    },
+    {
+      "id": "onion",
+      "label": "Onion",
+      "group": "vegetable",
+      "path": "M46 14 Q42 31 26 42 C4 58 13 86 38 91 L50 98 L62 92 C89 87 97 60 73 42 Q57 31 56 14 Z",
+      "leaf": "",
+      "stem": "M46 16 L43 5 L52 10 L59 5 L56 17 Z",
+      "detail": "M38 36 Q15 64 33 84 M63 37 Q85 65 67 85 M47 34 L44 44 M49 82 L50 93",
+      "face": {
+        "x": 51,
+        "y": 62,
+        "scale": 1
+      }
+    },
+    {
+      "id": "garlic",
+      "label": "Garlic",
+      "group": "vegetable",
+      "path": "M45 24 L43 7 Q50 2 57 7 L55 25 C62 34 81 38 86 56 C95 80 75 94 61 89 Q49 98 38 89 C16 97 4 70 16 53 Q25 38 45 24 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M42 32 Q20 63 36 84 M56 32 Q79 62 64 85 M50 77 L50 92",
+      "face": {
+        "x": 50,
+        "y": 59,
+        "scale": 0.95
+      }
+    },
+    {
+      "id": "corn",
+      "label": "Corn",
+      "group": "vegetable",
+      "path": "M35 18 Q50 6 65 18 C80 34 76 75 63 90 Q49 102 36 90 C22 73 20 35 35 18 Z",
+      "leaf": "M36 92 Q12 79 10 41 Q30 53 44 84 L50 94 L57 84 Q72 53 90 42 Q87 79 65 94 Z",
+      "stem": "",
+      "detail": "M36 28 L42 28 M56 28 L63 28 M32 39 L38 39 M60 39 L66 39 M38 75 L43 75 M55 75 L60 75",
+      "face": {
+        "x": 50,
+        "y": 53,
+        "scale": 0.85
+      }
+    },
+    {
+      "id": "mushroom",
+      "label": "Mushroom",
+      "group": "vegetable",
+      "path": "M8 52 C12 26 31 9 50 9 C72 8 91 29 94 53 Q91 64 62 64 L66 86 C67 99 35 99 35 86 L38 64 Q8 66 8 52 Z",
+      "leaf": "",
+      "stem": "",
+      "detail": "M18 46 Q24 33 33 30 M75 39 Q81 44 82 49 M39 68 L61 68",
+      "face": {
+        "x": 51,
+        "y": 45,
+        "scale": 1
+      }
+    }
+  ],
+  "colors": [
+    {
+      "name": "Apricot",
+      "hex": "#F4A66A"
+    },
+    {
+      "name": "Mango",
+      "hex": "#F6C35B"
+    },
+    {
+      "name": "Lemon",
+      "hex": "#E7D967"
+    },
+    {
+      "name": "Lime",
+      "hex": "#BBD76B"
+    },
+    {
+      "name": "Sage",
+      "hex": "#B5CBB7"
+    },
+    {
+      "name": "Mint",
+      "hex": "#86CBA9"
+    },
+    {
+      "name": "Cucumber",
+      "hex": "#62AD8B"
+    },
+    {
+      "name": "Spinach",
+      "hex": "#3D866C"
+    },
+    {
+      "name": "Blueberry",
+      "hex": "#9DBFDB"
+    },
+    {
+      "name": "Plum",
+      "hex": "#9A82B7"
+    },
+    {
+      "name": "Lavender",
+      "hex": "#C6B7DC"
+    },
+    {
+      "name": "Dragon fruit",
+      "hex": "#D78CAB"
+    },
+    {
+      "name": "Strawberry",
+      "hex": "#E68187"
+    },
+    {
+      "name": "Tomato",
+      "hex": "#DE735D"
+    },
+    {
+      "name": "Cocoa",
+      "hex": "#B58B70"
+    },
+    {
+      "name": "Coconut",
+      "hex": "#E5D9BE"
+    }
+  ],
+  "faces": [
+    {
+      "id": "quiet",
+      "label": "Quiet"
+    },
+    {
+      "id": "smile",
+      "label": "Smile"
+    },
+    {
+      "id": "grin",
+      "label": "Grin"
+    },
+    {
+      "id": "wink",
+      "label": "Wink"
+    },
+    {
+      "id": "sleepy",
+      "label": "Sleepy"
+    },
+    {
+      "id": "surprised",
+      "label": "Surprised"
+    },
+    {
+      "id": "cheeky",
+      "label": "Cheeky"
+    },
+    {
+      "id": "determined",
+      "label": "Determined"
+    }
+  ],
+  "glasses": [
+    {
+      "id": "none",
+      "label": "None"
+    },
+    {
+      "id": "round",
+      "label": "Round"
+    },
+    {
+      "id": "square",
+      "label": "Square"
+    },
+    {
+      "id": "cat-eye",
+      "label": "Cat eye"
+    },
+    {
+      "id": "aviator",
+      "label": "Aviator"
+    }
+  ]
+}

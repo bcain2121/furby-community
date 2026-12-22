@@ -1,0 +1,50 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <queries>
+        <package android:name="com.google.android.gm" />
+    </queries>
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Furby"
+        android:theme="@style/Theme.Furby"
+        android:supportsRtl="true">
+        <provider android:name=".FurbyFileProvider" android:authorities="${applicationId}.artifacts"
+            android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/artifact_paths" />
+        </provider>
+        <service android:name=".PdfPreviewService" android:exported="false" android:isolatedProcess="true" />
+        <service android:name=".BackgroundConnectionService" android:exported="false" android:foregroundServiceType="connectedDevice" android:stopWithTask="false" />
+        <service
+            android:name=".DesktopViewerSessionService"
+            android:exported="false"
+            android:process=":desk"
+            android:stopWithTask="true" />
+        <activity
+            android:name=".DesktopViewerActivity"
+            android:windowSoftInputMode="adjustResize"
+            android:exported="false"
+            android:process=":desk"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:launchMode="singleInstance"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|keyboard|navigation|density|uiMode" />
+        <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize">
+        </activity>
+        <activity-alias android:name=".launcher.Default" android:targetActivity=".MainActivity" android:enabled="true" android:exported="true" android:icon="@mipmap/ic_launcher">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+    </application>
+</manifest>

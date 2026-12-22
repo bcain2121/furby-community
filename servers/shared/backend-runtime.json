@@ -1,0 +1,9 @@
+{
+  "format": "furby-backend-runtime/v1",
+  "protocol": 1,
+  "stateGeneration": 10,
+  "coreSchema": [10, 11],
+  "recoveryPolicy": "furby-app-recovery/no-replay-v1",
+  "ownedInstallRoot": true,
+  "entryPoint": "src/app/server.ts"
+}

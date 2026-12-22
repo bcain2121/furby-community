@@ -1,0 +1,13 @@
+Furby integration directory
+
+App names, identifiers and provider logos: https://docs.composio.dev/toolkits
+Catalog metadata is a bundled discovery snapshot. Connection availability is checked live.
+Logos identify the respective services and remain the property of their owners.
+
+Category assignments adapted from the Rakazo public integration directory:
+https://rakazo.com/integrations/
+https://github.com/elie222/rakazo
+Copyright 2026 Rakazo contributors. Apache License, Version 2.0.
+The license is bundled at licenses/Rakazo-Apache-2.0.txt.
+Furby joins these category labels to Composio's directory identifiers; unmatched
+apps appear under More apps. No Rakazo UI or application runtime code is included.

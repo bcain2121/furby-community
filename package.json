@@ -1,0 +1,16 @@
+{
+  "name": "furby-community-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preflight": "node community.mjs check",
+    "setup:server": "node community.mjs check && npm --prefix servers/shared ci --include=dev --no-audit --no-fund",
+    "build": "npm --prefix servers/shared run build",
+    "contracts": "npm --prefix servers/shared run contracts:app -- --check",
+    "start": "node community.mjs start",
+    "health": "node community.mjs health",
+    "pair:open": "node community.mjs open",
+    "pair:approve": "bash -c 'read -rs -p \"Code on your device: \" code && echo >&2 && printf \"%s\" \"$code\" | node community.mjs approve'",
+    "pair:close": "node community.mjs close"
+  }
+}

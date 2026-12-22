@@ -1,0 +1,2221 @@
+{
+  "fixtureOnly": true,
+  "snapshot": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "cursor": 1,
+    "agents": [
+      {
+        "id": "10000000-0000-4000-8000-000000000001",
+        "role": "companion",
+        "parentId": null,
+        "name": "Fixture Companion",
+        "purpose": "Synthetic contract test only",
+        "soul": "",
+        "instructions": "",
+        "appearance": {
+          "mode": "character",
+          "shape": "pebble",
+          "color": "#F4A66A",
+          "face": "quiet"
+        },
+        "model": "fixture/model",
+        "thinking": "medium",
+        "status": "active",
+        "revision": 1,
+        "mainThreadId": "10000000-0000-4000-8000-000000000002"
+      }
+    ],
+    "threads": [
+      {
+        "id": "10000000-0000-4000-8000-000000000002",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "kind": "main",
+        "title": "Fixture Companion"
+      }
+    ],
+    "runs": [
+      {
+        "id": "10000000-0000-4000-8000-000000000003",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "status": "completed",
+        "input": "Synthetic request",
+        "requestKey": "10000000-0000-4000-8000-000000000004",
+        "requestedModel": "fixture/model",
+        "effectiveModel": "fixture/model",
+        "output": "Synthetic response",
+        "error": null,
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "10000000-0000-4000-8000-000000000008",
+        "delegatorId": "10000000-0000-4000-8000-000000000001",
+        "executorId": "10000000-0000-4000-8000-000000000001",
+        "sourceRunId": "10000000-0000-4000-8000-000000000003",
+        "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+        "threadId": "10000000-0000-4000-8000-000000000009",
+        "returnThreadId": "10000000-0000-4000-8000-000000000002",
+        "title": "Synthetic work thread",
+        "brief": "Fixture brief only",
+        "briefTruncated": false,
+        "modelPin": "fixture/model",
+        "thinkingPin": "medium",
+        "maxSeconds": 900,
+        "maxToolCalls": 24,
+        "latestRunId": "10000000-0000-4000-8000-000000000010",
+        "status": "completed",
+        "requestedModel": "fixture/model",
+        "effectiveModel": "fixture/model",
+        "modelReason": "Task model is pinned",
+        "reportStatus": "delivered",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z"
+      }
+    ],
+    "futureOptionalField": "ignored"
+  },
+  "admission": {
+    "run": {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "threadId": "10000000-0000-4000-8000-000000000002",
+      "agentId": "10000000-0000-4000-8000-000000000001",
+      "status": "completed",
+      "input": "Synthetic request",
+      "requestKey": "10000000-0000-4000-8000-000000000004",
+      "requestedModel": "fixture/model",
+      "effectiveModel": "fixture/model",
+      "output": "Synthetic response",
+      "error": null,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:01.000Z"
+    },
+    "created": false,
+    "cursor": 1
+  },
+  "agentLifecycle": {
+    "agent": {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "role": "companion",
+      "parentId": null,
+      "name": "Fixture Companion",
+      "purpose": "Synthetic contract test only",
+      "soul": "",
+      "instructions": "",
+      "appearance": {
+        "mode": "character",
+        "shape": "pebble",
+        "color": "#F4A66A",
+        "face": "quiet"
+      },
+      "model": "fixture/model",
+      "thinking": "medium",
+      "status": "active",
+      "revision": 1,
+      "mainThreadId": "10000000-0000-4000-8000-000000000002"
+    },
+    "counts": {
+      "queued": 2,
+      "running": 1,
+      "stopping": 0
+    }
+  },
+  "messagePage": {
+    "thread": {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "agentId": "10000000-0000-4000-8000-000000000001",
+      "kind": "main",
+      "title": "Fixture Companion"
+    },
+    "messages": [
+      {
+        "id": "10000000-0000-4000-8000-000000000006",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "role": "assistant",
+        "content": "Synthetic response",
+        "createdAt": "2026-11-02T00:00:01.000Z"
+      }
+    ],
+    "nextBefore": null
+  },
+  "unknownEvent": {
+    "seq": 2,
+    "type": "future.optional",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "runId": null,
+    "data": {
+      "futureValue": true
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "scalarOptionalEvent": {
+    "seq": 3,
+    "type": "future.scalar",
+    "agentId": null,
+    "threadId": null,
+    "runId": null,
+    "data": "Optional scalar payload",
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "taskRun": {
+    "id": "10000000-0000-4000-8000-000000000010",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "status": "completed",
+    "input": "Synthetic request",
+    "requestKey": "10000000-0000-4000-8000-000000000004",
+    "requestedModel": "fixture/model",
+    "effectiveModel": "fixture/model",
+    "output": "Synthetic response",
+    "error": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "origin": "task",
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "senderAgentId": "10000000-0000-4000-8000-000000000001",
+    "modelPinned": true,
+    "modelReason": "Task model is pinned"
+  },
+  "assignment": {
+    "id": "10000000-0000-4000-8000-000000000011",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "runId": "10000000-0000-4000-8000-000000000010",
+    "role": "assignment",
+    "content": "Fixture brief only",
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  },
+  "coordination": {
+    "id": "10000000-0000-4000-8000-000000000012",
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "kind": "result",
+    "senderId": "10000000-0000-4000-8000-000000000001",
+    "recipientId": "10000000-0000-4000-8000-000000000001",
+    "sourceRunId": "10000000-0000-4000-8000-000000000010",
+    "returnRunId": "10000000-0000-4000-8000-000000000003",
+    "status": "delivered",
+    "content": "Synthetic saved result",
+    "createdAt": "2026-11-02T00:00:01.000Z"
+  },
+  "workspaceGrant": {
+    "id": "10000000-0000-4000-8000-000000000013",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "resourceAgentId": "10000000-0000-4000-8000-000000000001",
+    "parentId": null,
+    "path": "notes",
+    "scope": "directory",
+    "operations": [
+      "list",
+      "read",
+      "write"
+    ],
+    "maxBytes": 32768,
+    "expiresAt": null,
+    "delegableTo": [],
+    "status": "active",
+    "revision": 1,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "fileEffect": {
+    "id": "10000000-0000-4000-8000-000000000014",
+    "runId": "10000000-0000-4000-8000-000000000003",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "grantId": "10000000-0000-4000-8000-000000000013",
+    "resourceAgentId": "10000000-0000-4000-8000-000000000001",
+    "path": "notes/fixture.md",
+    "status": "completed",
+    "error": null,
+    "result": {
+      "hash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "bytes": 14,
+      "reconciled": true
+    },
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "learning": {
+    "id": "10000000-0000-4000-8000-000000000015",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "kind": "procedure",
+    "title": "Synthetic review procedure",
+    "content": "Contract fixture only",
+    "procedure": {
+      "when": "Only in an isolated test",
+      "steps": [
+        "Read the supplied fixture",
+        "Return the expected test marker"
+      ],
+      "outcome": "An isolated assertion"
+    },
+    "revision": 2,
+    "deleted": false,
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "changedBy": "10000000-0000-4000-8000-000000000001",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "artifact": {
+    "id": "10000000-0000-4000-8000-000000000016",
+    "artifactId": "10000000-0000-4000-8000-000000000017",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "revision": 2,
+    "latestRevision": 2,
+    "name": "fixture-notes.md",
+    "mime": "text/markdown",
+    "category": "document",
+    "bytes": 128,
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "source": "generated",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "runId": "10000000-0000-4000-8000-000000000003",
+    "jobId": null,
+    "preview": "text",
+    "availability": "available",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "taskId": null,
+    "sourceTitle": "Fixture Companion"
+  },
+  "browserStorageInfo": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "runtime": {
+      "files": 2,
+      "bytes": 2048,
+      "allocatedBytes": 8192,
+      "present": true
+    },
+    "engine": {
+      "files": 2,
+      "bytes": 2048,
+      "allocatedBytes": 8192,
+      "present": true
+    },
+    "engineShared": true,
+    "profile": {
+      "files": 2,
+      "bytes": 2048,
+      "allocatedBytes": 8192,
+      "present": true
+    },
+    "cache": {
+      "files": 2,
+      "bytes": 2048,
+      "allocatedBytes": 8192,
+      "present": true
+    },
+    "running": false,
+    "sessionId": null
+  },
+  "browserStorageReview": {
+    "id": "10000000-0000-4000-8000-000000000101",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "kind": "profile",
+    "sessionId": null,
+    "bytes": 4096,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "expiresAt": "2026-11-02T00:05:00.000Z",
+    "removesLogins": true
+  },
+  "browserStorageReceipt": {
+    "id": "10000000-0000-4000-8000-000000000102",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "requestKey": "10000000-0000-4000-8000-000000000103",
+    "reviewId": "10000000-0000-4000-8000-000000000101",
+    "kind": "profile",
+    "status": "completed",
+    "reason": null,
+    "files": 2,
+    "bytes": 4096,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "attachedMessage": {
+    "id": "10000000-0000-4000-8000-000000000006",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "runId": "10000000-0000-4000-8000-000000000003",
+    "role": "user",
+    "content": "Read this selected fixture",
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "attachments": [
+      {
+        "id": "10000000-0000-4000-8000-000000000016",
+        "artifactId": "10000000-0000-4000-8000-000000000017",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "revision": 2,
+        "latestRevision": 2,
+        "name": "fixture-notes.md",
+        "mime": "text/markdown",
+        "category": "document",
+        "bytes": 128,
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "source": "generated",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "jobId": null,
+        "preview": "text",
+        "availability": "available",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "taskId": null,
+        "sourceTitle": "Fixture Companion",
+        "referenceRevision": 1,
+        "referenceStatus": "active",
+        "inputKind": "text"
+      }
+    ]
+  },
+  "voiceJob": {
+    "id": "10000000-0000-4000-8000-000000000018",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "revision": 3,
+    "status": "ready",
+    "bytes": 25644,
+    "durationMs": 800,
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "transcript": "Synthetic voice review only",
+    "provider": "fixture-asr",
+    "model": "fixture-model",
+    "language": "en",
+    "error": null,
+    "attempts": 1,
+    "appliedRunId": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "voiceMessagePage": {
+    "messages": [
+      {
+        "id": "10000000-0000-4000-8000-000000000018",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "revision": 3,
+        "status": "ready",
+        "bytes": 25644,
+        "durationMs": 800,
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "transcript": "Synthetic voice review only",
+        "provider": "fixture-asr",
+        "model": "fixture-model",
+        "language": "en",
+        "error": null,
+        "attempts": 1,
+        "appliedRunId": "10000000-0000-4000-8000-000000000003",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z",
+        "mode": "message",
+        "audioAvailable": true,
+        "stopCommandId": null
+      }
+    ],
+    "nextBefore": null
+  },
+  "searchPage": {
+    "scope": {
+      "mode": "owner",
+      "agentId": null
+    },
+    "query": "Synthetic",
+    "type": "messages",
+    "results": [
+      {
+        "id": "10000000-0000-4000-8000-000000000006",
+        "kind": "message",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "agentName": "Fixture Companion",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "taskId": null,
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "messageId": "10000000-0000-4000-8000-000000000006",
+        "artifactVersionId": null,
+        "role": "assistant",
+        "title": "Fixture Companion",
+        "snippet": "Synthetic response",
+        "snippetTruncated": false,
+        "createdAt": "2026-11-02T00:00:01.000Z",
+        "availability": null
+      }
+    ],
+    "nextBefore": null
+  },
+  "peerLink": {
+    "id": "10000000-0000-4000-8000-000000000019",
+    "senderId": "10000000-0000-4000-8000-000000000001",
+    "recipientId": "10000000-0000-4000-8000-000000000020",
+    "parentId": null,
+    "parentRevision": null,
+    "purpose": "Review explicitly approved fixture inputs",
+    "sourceKinds": [
+      "owner-request"
+    ],
+    "artifactVersionIds": [],
+    "ownerNote": "Synthetic policy only",
+    "expiresAt": null,
+    "maxHops": 2,
+    "maxMessages": 2,
+    "maxSeconds": 30,
+    "maxToolCalls": 2,
+    "maxOutputTokens": 500,
+    "allowCompanionAllocation": false,
+    "status": "active",
+    "revision": 1,
+    "authorityStamp": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:00.000Z"
+  },
+  "peerLinkUpdatedEvent": {
+    "seq": 6,
+    "type": "peer-link.updated",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": null,
+    "runId": null,
+    "data": {
+      "id": "10000000-0000-4000-8000-000000000019",
+      "senderId": "10000000-0000-4000-8000-000000000001",
+      "recipientId": "10000000-0000-4000-8000-000000000020",
+      "revision": 1,
+      "status": "active"
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "peerTask": {
+    "id": "10000000-0000-4000-8000-000000000008",
+    "delegatorId": "10000000-0000-4000-8000-000000000001",
+    "executorId": "10000000-0000-4000-8000-000000000020",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "returnThreadId": "10000000-0000-4000-8000-000000000002",
+    "title": "Synthetic work thread",
+    "brief": "Fixture brief only",
+    "briefTruncated": false,
+    "modelPin": "fixture/model",
+    "thinkingPin": "medium",
+    "maxSeconds": 900,
+    "maxToolCalls": 24,
+    "latestRunId": "10000000-0000-4000-8000-000000000010",
+    "status": "waiting",
+    "requestedModel": "fixture/model",
+    "effectiveModel": "fixture/model",
+    "modelReason": "Task model is pinned",
+    "reportStatus": "delivered",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "peer": {
+      "id": "10000000-0000-4000-8000-000000000021",
+      "rootId": "10000000-0000-4000-8000-000000000022",
+      "rootRevision": 2,
+      "senderId": "10000000-0000-4000-8000-000000000001",
+      "recipientId": "10000000-0000-4000-8000-000000000020",
+      "status": "waiting",
+      "replyStatus": "none",
+      "readOnlyReason": "This peer thread uses an approved shared context. Return to the requesting identity chat to change the request."
+    }
+  },
+  "peerCoordination": {
+    "id": "10000000-0000-4000-8000-000000000012",
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "kind": "assignment",
+    "senderId": "10000000-0000-4000-8000-000000000001",
+    "recipientId": "10000000-0000-4000-8000-000000000020",
+    "sourceRunId": "10000000-0000-4000-8000-000000000010",
+    "returnRunId": "10000000-0000-4000-8000-000000000003",
+    "status": "waiting",
+    "content": "{\"instruction\":\"Fixture peer instruction\",\"approvedContext\":{\"sourceKind\":\"owner-request\",\"brief\":\"Only the approved fixture brief\",\"ownerNote\":\"Fixture shared note\",\"files\":[]}}",
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "channel": "peer",
+    "peerRootId": "10000000-0000-4000-8000-000000000022",
+    "peerThreadId": "10000000-0000-4000-8000-000000000009"
+  },
+  "peerUpdatedEvent": {
+    "seq": 4,
+    "type": "peer.updated",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "runId": null,
+    "data": {
+      "id": "10000000-0000-4000-8000-000000000022",
+      "status": "active",
+      "revision": 2
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "peerRequestEvent": {
+    "seq": 5,
+    "type": "peer.request.saved",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "runId": null,
+    "data": {
+      "id": "10000000-0000-4000-8000-000000000021",
+      "rootId": "10000000-0000-4000-8000-000000000022",
+      "senderId": "10000000-0000-4000-8000-000000000001",
+      "recipientId": "10000000-0000-4000-8000-000000000020",
+      "taskId": "10000000-0000-4000-8000-000000000008",
+      "threadId": "10000000-0000-4000-8000-000000000009"
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "configuredModel": {
+    "id": "fixture/model",
+    "name": "Synthetic configured model",
+    "provider": "fixture",
+    "thinkingLevels": [
+      "off",
+      "medium",
+      "high"
+    ],
+    "input": [
+      "text"
+    ],
+    "contextWindow": 65536,
+    "maxOutputTokens": 8192,
+    "taskCompatible": true
+  },
+  "modelPolicy": {
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "revision": 2,
+    "automatic": true,
+    "allowed": [
+      {
+        "model": "fixture/model",
+        "thinking": [
+          "medium",
+          "high"
+        ]
+      }
+    ],
+    "maxSeconds": 120,
+    "maxToolCalls": 4,
+    "maxOutputTokens": 1024,
+    "maxProviderCalls": 5,
+    "maxContextBytes": 65536
+  },
+  "modelRun": {
+    "mode": "automatic",
+    "policyRevision": 2,
+    "requestedThinking": "high",
+    "effectiveThinking": "high",
+    "maxSeconds": 120,
+    "maxToolCalls": 4,
+    "maxOutputTokens": 1024,
+    "maxProviderCalls": 5,
+    "maxContextBytes": 65536,
+    "providerCalls": 2,
+    "outputTokens": 42,
+    "reservedTokens": 0,
+    "inputTokens": 100,
+    "uncertainCalls": 0
+  },
+  "modelPolicyEvent": {
+    "seq": 7,
+    "type": "model-policy.updated",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": null,
+    "runId": null,
+    "data": {
+      "agentId": "10000000-0000-4000-8000-000000000001",
+      "revision": 2
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "modelTask": {
+    "id": "10000000-0000-4000-8000-000000000008",
+    "delegatorId": "10000000-0000-4000-8000-000000000001",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "returnThreadId": "10000000-0000-4000-8000-000000000002",
+    "title": "Synthetic work thread",
+    "brief": "Fixture brief only",
+    "briefTruncated": false,
+    "modelPin": null,
+    "thinkingPin": null,
+    "maxSeconds": 900,
+    "maxToolCalls": 24,
+    "latestRunId": "10000000-0000-4000-8000-000000000010",
+    "status": "completed",
+    "requestedModel": "fixture/model",
+    "effectiveModel": "fixture/model",
+    "modelReason": "Companion choice within executor policy revision 2",
+    "reportStatus": "delivered",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "modelPolicy": {
+      "mode": "automatic",
+      "policyRevision": 2,
+      "requestedThinking": "high",
+      "effectiveThinking": "high",
+      "maxSeconds": 120,
+      "maxToolCalls": 4,
+      "maxOutputTokens": 1024,
+      "maxProviderCalls": 5,
+      "maxContextBytes": 65536,
+      "providerCalls": 2,
+      "outputTokens": 42,
+      "reservedTokens": 0,
+      "inputTokens": 100,
+      "uncertainCalls": 0
+    },
+    "modelSelection": {
+      "taskId": "10000000-0000-4000-8000-000000000008",
+      "executorId": "10000000-0000-4000-8000-000000000001",
+      "revision": 0,
+      "mode": "automatic",
+      "modelPin": null,
+      "thinkingPin": null,
+      "route": {
+        "model": "fixture/model",
+        "thinking": "high",
+        "policyRevision": 2
+      }
+    }
+  },
+  "modelTaskRun": {
+    "id": "10000000-0000-4000-8000-000000000010",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "status": "completed",
+    "input": "Synthetic request",
+    "requestKey": "10000000-0000-4000-8000-000000000004",
+    "requestedModel": "fixture/model",
+    "effectiveModel": "fixture/model",
+    "output": "Synthetic response",
+    "error": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "origin": "task",
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "senderAgentId": "10000000-0000-4000-8000-000000000001",
+    "modelPinned": true,
+    "modelReason": "Task model is pinned",
+    "modelPolicy": {
+      "mode": "automatic",
+      "policyRevision": 2,
+      "requestedThinking": "high",
+      "effectiveThinking": "high",
+      "maxSeconds": 120,
+      "maxToolCalls": 4,
+      "maxOutputTokens": 1024,
+      "maxProviderCalls": 5,
+      "maxContextBytes": 65536,
+      "providerCalls": 2,
+      "outputTokens": 42,
+      "reservedTokens": 0,
+      "inputTokens": 100,
+      "uncertainCalls": 0
+    }
+  },
+  "taskModelSelection": {
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "revision": 0,
+    "mode": "automatic",
+    "modelPin": null,
+    "thinkingPin": null,
+    "route": {
+      "model": "fixture/model",
+      "thinking": "high",
+      "policyRevision": 2
+    }
+  },
+  "taskPinReceipt": {
+    "selection": {
+      "taskId": "10000000-0000-4000-8000-000000000008",
+      "executorId": "10000000-0000-4000-8000-000000000001",
+      "revision": 1,
+      "mode": "pin",
+      "modelPin": "fixture/model",
+      "thinkingPin": "medium",
+      "route": {
+        "model": "fixture/model",
+        "thinking": "high",
+        "policyRevision": 2
+      }
+    },
+    "acceptedRevision": 1,
+    "replayed": false
+  },
+  "device": {
+    "id": "10000000-0000-4000-8000-000000000023",
+    "name": "Synthetic phone",
+    "status": "active",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "approvedAt": "2026-11-02T00:00:00.000Z",
+    "revokedAt": null,
+    "expiresAt": 1796256000000,
+    "lastSeenAt": null
+  },
+  "devicePage": {
+    "devices": [
+      {
+        "id": "10000000-0000-4000-8000-000000000023",
+        "name": "Synthetic phone",
+        "status": "active",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "approvedAt": "2026-11-02T00:00:00.000Z",
+        "revokedAt": null,
+        "expiresAt": 1796256000000,
+        "lastSeenAt": null
+      }
+    ],
+    "currentDeviceId": "10000000-0000-4000-8000-000000000023",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "nextBefore": null,
+    "serverTime": "2026-11-02T00:00:01.000Z"
+  },
+  "provider": {
+    "id": "fixture",
+    "name": "Synthetic provider",
+    "configured": false,
+    "source": null,
+    "storedType": null,
+    "methods": [
+      "api_key",
+      "oauth"
+    ],
+    "chatModels": 1
+  },
+  "providerAttempt": {
+    "id": "10000000-0000-4000-8000-000000000025",
+    "providerId": "fixture",
+    "operation": "login",
+    "method": "api_key",
+    "status": "waiting",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "expiresAt": 1796256000000,
+    "refreshNeeded": false,
+    "prompt": {
+      "id": "10000000-0000-4000-8000-000000000026",
+      "type": "secret",
+      "message": "Synthetic key entry"
+    },
+    "link": null,
+    "reason": null
+  },
+  "providerTest": {
+    "id": "10000000-0000-4000-8000-000000000027",
+    "providerId": "fixture",
+    "model": "fixture/model",
+    "status": "succeeded",
+    "inputTokens": 8,
+    "outputTokens": 1,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "connection": {
+    "id": "10000000-0000-4000-8000-000000000029",
+    "name": "fixture",
+    "config": {
+      "url": "https://fixture.invalid/mcp"
+    },
+    "revision": 1,
+    "status": "saved",
+    "configHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "access": null,
+    "latestOperation": {
+      "id": "10000000-0000-4000-8000-000000000030",
+      "connectionId": "10000000-0000-4000-8000-000000000029",
+      "kind": "discover",
+      "status": "connected",
+      "configHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "manifest": {
+        "tools": [
+          {
+            "key": "echo",
+            "name": "mcp__fixture__echo",
+            "description": "Synthetic read-only echo",
+            "declaration": {
+              "name": "mcp__fixture__echo",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "fingerprint": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+          }
+        ],
+        "resources": [
+          {
+            "uri": "fixture://hello",
+            "name": "hello",
+            "mimeType": "text/plain"
+          }
+        ],
+        "templates": []
+      },
+      "reason": null,
+      "prompt": null,
+      "link": null,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:01.000Z",
+      "expiresAt": 1796256000000
+    },
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "connectionOperation": {
+    "id": "10000000-0000-4000-8000-000000000030",
+    "connectionId": "10000000-0000-4000-8000-000000000029",
+    "kind": "discover",
+    "status": "connected",
+    "configHash": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "manifest": {
+      "tools": [
+        {
+          "key": "echo",
+          "name": "mcp__fixture__echo",
+          "description": "Synthetic read-only echo",
+          "declaration": {
+            "name": "mcp__fixture__echo",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "text": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "fingerprint": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        }
+      ],
+      "resources": [
+        {
+          "uri": "fixture://hello",
+          "name": "hello",
+          "mimeType": "text/plain"
+        }
+      ],
+      "templates": []
+    },
+    "reason": null,
+    "prompt": null,
+    "link": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "expiresAt": 1796256000000
+  },
+  "gmailCatalog": {
+    "clientConfigured": true,
+    "installed": true,
+    "version": "0.2.0",
+    "problem": null,
+    "accounts": [],
+    "suggestedAccounts": [
+      "owner@example.invalid"
+    ],
+    "checkedAt": "2026-11-02T00:00:00.000Z"
+  },
+  "gmailAuthorization": {
+    "id": "10000000-0000-4000-8000-000000000031",
+    "account": "owner@example.invalid",
+    "status": "waiting",
+    "reason": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "expiresAt": 1796256000000,
+    "prompt": {
+      "id": "10000000-0000-4000-8000-000000000032",
+      "type": "manual_code",
+      "message": "Complete Google callback URL"
+    },
+    "link": {
+      "type": "auth_url",
+      "url": "https://accounts.google.com/o/oauth2/v2/auth?state=synthetic-fixture-only"
+    }
+  },
+  "gmailDraft": {
+    "id": "10000000-0000-4000-8000-000000000033",
+    "revision": 2,
+    "status": "pending",
+    "source": {
+      "kind": "agent",
+      "agentId": "10000000-0000-4000-8000-000000000001",
+      "threadId": "10000000-0000-4000-8000-000000000002",
+      "runId": "10000000-0000-4000-8000-000000000003",
+      "taskId": null
+    },
+    "content": {
+      "account": "owner@example.invalid",
+      "to": [
+        "owner@example.invalid"
+      ],
+      "cc": [],
+      "bcc": [],
+      "subject": "Synthetic reviewed message",
+      "body": "Contract fixture only. No message was sent.",
+      "attachmentVersionIds": []
+    },
+    "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "attachments": [],
+    "actionId": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "gmailDraftPage": {
+    "drafts": [
+      {
+        "id": "10000000-0000-4000-8000-000000000033",
+        "revision": 2,
+        "status": "pending",
+        "source": {
+          "kind": "agent",
+          "agentId": "10000000-0000-4000-8000-000000000001",
+          "threadId": "10000000-0000-4000-8000-000000000002",
+          "runId": "10000000-0000-4000-8000-000000000003",
+          "taskId": null
+        },
+        "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "actionId": null,
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z",
+        "subject": "Synthetic reviewed message",
+        "account": "owner@example.invalid",
+        "to": [
+          "owner@example.invalid"
+        ],
+        "excerpt": "Contract fixture only. No message was sent."
+      }
+    ],
+    "nextBefore": null
+  },
+  "gmailReview": {
+    "id": "10000000-0000-4000-8000-000000000034",
+    "draft": {
+      "id": "10000000-0000-4000-8000-000000000033",
+      "revision": 2,
+      "status": "pending",
+      "source": {
+        "kind": "agent",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "taskId": null
+      },
+      "content": {
+        "account": "owner@example.invalid",
+        "to": [
+          "owner@example.invalid"
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Synthetic reviewed message",
+        "body": "Contract fixture only. No message was sent.",
+        "attachmentVersionIds": []
+      },
+      "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "attachments": [],
+      "actionId": null,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:01.000Z"
+    },
+    "packetHash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "accountRevision": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "expiresAt": 1796256000000,
+    "executor": "owner-approved-gmail",
+    "recipientPolicy": "self-recipient-pilot",
+    "createdAt": "2026-11-02T00:00:01.000Z"
+  },
+  "gmailAction": {
+    "id": "10000000-0000-4000-8000-000000000035",
+    "draftId": "10000000-0000-4000-8000-000000000033",
+    "reviewId": "10000000-0000-4000-8000-000000000034",
+    "revision": 2,
+    "status": "uncertain",
+    "account": "owner@example.invalid",
+    "messageId": null,
+    "threadId": null,
+    "reason": "provider-outcome-unknown",
+    "confirmedAt": null,
+    "checkedAt": null,
+    "checkReason": null,
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "gmailCheck": {
+    "id": "10000000-0000-4000-8000-000000000036",
+    "actionId": "10000000-0000-4000-8000-000000000035",
+    "status": "completed",
+    "reason": "message-not-observed",
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "schedule": {
+    "id": "10000000-0000-4000-8000-000000000037",
+    "revision": 2,
+    "definitionRevision": 1,
+    "status": "active",
+    "fields": {
+      "title": "Synthetic scheduled work",
+      "brief": "Contract fixture only. This is not an activated job.",
+      "executorId": "10000000-0000-4000-8000-000000000001",
+      "timing": {
+        "kind": "calendar",
+        "localTime": "09:00",
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "timeZone": "UTC"
+      },
+      "contextPolicy": "continue",
+      "returnTo": "companion",
+      "catchUp": "coalesce",
+      "graceSeconds": 60,
+      "modelPin": "fixture/model",
+      "thinkingPin": "high",
+      "maxSeconds": 120,
+      "maxToolCalls": 4
+    },
+    "nextAt": "2026-11-03T09:00:00.000Z",
+    "latestTaskId": "10000000-0000-4000-8000-000000000008",
+    "latestThreadId": "10000000-0000-4000-8000-000000000009",
+    "lastOccurrence": {
+      "id": "10000000-0000-4000-8000-000000000038",
+      "scheduleId": "10000000-0000-4000-8000-000000000037",
+      "definitionRevision": 1,
+      "trigger": "scheduled",
+      "status": "completed",
+      "fromAt": "2026-11-02T09:00:00.000Z",
+      "scheduledAt": "2026-11-02T09:00:00.000Z",
+      "coalesced": false,
+      "skippedEarlier": false,
+      "taskId": "10000000-0000-4000-8000-000000000008",
+      "runId": "10000000-0000-4000-8000-000000000010",
+      "threadId": "10000000-0000-4000-8000-000000000009",
+      "returnThreadId": "10000000-0000-4000-8000-000000000002",
+      "returnStatus": "delivered",
+      "reason": null,
+      "model": "fixture/model",
+      "thinking": "high",
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:01.000Z"
+    },
+    "blockReason": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "scheduleOccurrence": {
+    "id": "10000000-0000-4000-8000-000000000038",
+    "scheduleId": "10000000-0000-4000-8000-000000000037",
+    "definitionRevision": 1,
+    "trigger": "scheduled",
+    "status": "completed",
+    "fromAt": "2026-11-02T09:00:00.000Z",
+    "scheduledAt": "2026-11-02T09:00:00.000Z",
+    "coalesced": false,
+    "skippedEarlier": false,
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "runId": "10000000-0000-4000-8000-000000000010",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "returnThreadId": "10000000-0000-4000-8000-000000000002",
+    "returnStatus": "delivered",
+    "reason": null,
+    "model": "fixture/model",
+    "thinking": "high",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z"
+  },
+  "scheduleReview": {
+    "id": "10000000-0000-4000-8000-000000000039",
+    "schedule": {
+      "id": "10000000-0000-4000-8000-000000000037",
+      "revision": 2,
+      "definitionRevision": 1,
+      "status": "active",
+      "fields": {
+        "title": "Synthetic scheduled work",
+        "brief": "Contract fixture only. This is not an activated job.",
+        "executorId": "10000000-0000-4000-8000-000000000001",
+        "timing": {
+          "kind": "calendar",
+          "localTime": "09:00",
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "timeZone": "UTC"
+        },
+        "contextPolicy": "continue",
+        "returnTo": "companion",
+        "catchUp": "coalesce",
+        "graceSeconds": 60,
+        "modelPin": "fixture/model",
+        "thinkingPin": "high",
+        "maxSeconds": 120,
+        "maxToolCalls": 4
+      },
+      "nextAt": "2026-11-03T09:00:00.000Z",
+      "latestTaskId": "10000000-0000-4000-8000-000000000008",
+      "latestThreadId": "10000000-0000-4000-8000-000000000009",
+      "lastOccurrence": {
+        "id": "10000000-0000-4000-8000-000000000038",
+        "scheduleId": "10000000-0000-4000-8000-000000000037",
+        "definitionRevision": 1,
+        "trigger": "scheduled",
+        "status": "completed",
+        "fromAt": "2026-11-02T09:00:00.000Z",
+        "scheduledAt": "2026-11-02T09:00:00.000Z",
+        "coalesced": false,
+        "skippedEarlier": false,
+        "taskId": "10000000-0000-4000-8000-000000000008",
+        "runId": "10000000-0000-4000-8000-000000000010",
+        "threadId": "10000000-0000-4000-8000-000000000009",
+        "returnThreadId": "10000000-0000-4000-8000-000000000002",
+        "returnStatus": "delivered",
+        "reason": null,
+        "model": "fixture/model",
+        "thinking": "high",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z"
+      },
+      "blockReason": null,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:01.000Z"
+    },
+    "expiresAt": 1796256000000,
+    "preview": [
+      "2026-11-03T09:00:00.000Z",
+      "2026-11-04T09:00:00.000Z",
+      "2026-11-05T09:00:00.000Z"
+    ],
+    "overdue": null,
+    "plannedNextAt": "2026-11-03T09:00:00.000Z",
+    "queuedWork": 0,
+    "replacesQueuedWork": false,
+    "model": "fixture/model",
+    "thinking": "high",
+    "policyRevision": 2,
+    "maxSeconds": 120,
+    "maxToolCalls": 4,
+    "maxOutputTokens": 2000,
+    "maxProviderCalls": 4,
+    "maxContextBytes": 65536,
+    "returnAgentId": "10000000-0000-4000-8000-000000000001",
+    "returnThreadId": "10000000-0000-4000-8000-000000000002",
+    "capabilities": [
+      "Own registered files"
+    ],
+    "workspaceGrants": [],
+    "peerPermissions": [],
+    "createdAt": "2026-11-02T00:00:01.000Z"
+  },
+  "scheduledTask": {
+    "id": "10000000-0000-4000-8000-000000000008",
+    "delegatorId": "10000000-0000-4000-8000-000000000001",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "returnThreadId": "10000000-0000-4000-8000-000000000002",
+    "title": "Synthetic work thread",
+    "brief": "Fixture brief only",
+    "briefTruncated": false,
+    "modelPin": "fixture/model",
+    "thinkingPin": "medium",
+    "maxSeconds": 900,
+    "maxToolCalls": 24,
+    "latestRunId": "10000000-0000-4000-8000-000000000010",
+    "status": "completed",
+    "requestedModel": "fixture/model",
+    "effectiveModel": "fixture/model",
+    "modelReason": "Task model is pinned",
+    "reportStatus": "delivered",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "schedule": {
+      "scheduleId": "10000000-0000-4000-8000-000000000037",
+      "occurrenceId": "10000000-0000-4000-8000-000000000038",
+      "scheduledAt": "2026-11-02T09:00:00.000Z",
+      "trigger": "scheduled",
+      "contextPolicy": "continue",
+      "managedModel": true
+    }
+  },
+  "environmentCatalog": {
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "ownerAgentId": "10000000-0000-4000-8000-000000000001",
+    "ownerChoices": [],
+    "entries": [
+      {
+        "id": "10000000-0000-4000-8000-000000000040",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "name": "EXAMPLE_API_KEY",
+        "label": "Synthetic service",
+        "revision": 1,
+        "status": "saved",
+        "masked": "••••••••",
+        "sharedWith": [],
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z"
+      }
+    ],
+    "requests": [
+      {
+        "id": "10000000-0000-4000-8000-000000000041",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "requestedBy": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "name": "EXAMPLE_API_KEY",
+        "label": "Synthetic service",
+        "purpose": "Offline contract setup only",
+        "status": "pending",
+        "entryId": null,
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z"
+      }
+    ],
+    "usage": "interactive-companion-shell",
+    "limits": {
+      "entriesPerAgent": 64,
+      "valueBytes": 8192,
+      "selectedKeys": 8
+    }
+  },
+  "environmentReceipt": {
+    "requestKey": "10000000-0000-4000-8000-000000000042",
+    "entryId": "10000000-0000-4000-8000-000000000040",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "operation": "save",
+    "recipientId": null,
+    "acceptedRevision": 1,
+    "createdAt": "2026-11-02T00:00:01.000Z"
+  },
+  "debugHistoryPage": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "agentId": null,
+    "entries": [
+      {
+        "id": "m:10000000-0000-4000-8000-000000000043",
+        "sourceId": "10000000-0000-4000-8000-000000000043",
+        "kind": "message",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "agentName": "Fixture Companion",
+        "agentNameAtSend": "Fixture Companion",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "threadKind": "main",
+        "taskId": null,
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "requestKey": "10000000-0000-4000-8000-000000000004",
+        "text": "Synthetic request",
+        "at": "2026-11-02T00:00:00.000Z",
+        "status": "completed",
+        "requestedModel": "fixture/model",
+        "effectiveModel": "fixture/model",
+        "error": null,
+        "attachmentVersionIds": [],
+        "voiceSourceId": null,
+        "targets": [],
+        "textWithheld": false,
+        "textRedacted": false
+      }
+    ],
+    "nextBefore": null,
+    "observedAt": "2026-11-02T00:00:01.000Z",
+    "redaction": "known-patterns-and-current-keys",
+    "coverage": {
+      "acceptedMessages": true,
+      "guidance": true,
+      "recordedStops": true,
+      "historicalStopText": false,
+      "phoneAttempts": false
+    }
+  },
+  "chatStopReceipt": {
+    "id": "10000000-0000-4000-8000-000000000044",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "requestKey": "10000000-0000-4000-8000-000000000045",
+    "text": "stop",
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "runs": [
+      {
+        "id": "10000000-0000-4000-8000-000000000003",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "status": "completed"
+      }
+    ]
+  },
+  "debugInputEvent": {
+    "seq": 8,
+    "type": "debug.input",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "runId": null,
+    "data": {
+      "id": "10000000-0000-4000-8000-000000000044",
+      "kind": "stop"
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "environmentEvent": {
+    "seq": 9,
+    "type": "environment.updated",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": null,
+    "runId": null,
+    "data": {
+      "agentId": "10000000-0000-4000-8000-000000000001"
+    },
+    "at": "2026-11-02T00:00:01.000Z"
+  },
+  "messageDraft": {
+    "id": "10000000-0000-4000-8000-000000000033",
+    "revision": 2,
+    "status": "pending",
+    "source": {
+      "kind": "agent",
+      "agentId": "10000000-0000-4000-8000-000000000001",
+      "threadId": "10000000-0000-4000-8000-000000000002",
+      "runId": "10000000-0000-4000-8000-000000000003",
+      "taskId": null
+    },
+    "content": {
+      "account": "owner@example.invalid",
+      "to": [
+        "owner@example.invalid"
+      ],
+      "cc": [],
+      "bcc": [],
+      "subject": "Synthetic reviewed message",
+      "body": "Contract fixture only. No message was sent.",
+      "attachmentVersionIds": []
+    },
+    "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "attachments": [],
+    "actionId": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "service": "gmail",
+    "format": "email",
+    "action": null
+  },
+  "conversationDraftPage": {
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "scope": "companion",
+    "drafts": [
+      {
+        "id": "10000000-0000-4000-8000-000000000033",
+        "revision": 2,
+        "status": "pending",
+        "source": {
+          "kind": "agent",
+          "agentId": "10000000-0000-4000-8000-000000000001",
+          "threadId": "10000000-0000-4000-8000-000000000002",
+          "runId": "10000000-0000-4000-8000-000000000003",
+          "taskId": null
+        },
+        "content": {
+          "account": "owner@example.invalid",
+          "to": [
+            "owner@example.invalid"
+          ],
+          "cc": [],
+          "bcc": [],
+          "subject": "Synthetic reviewed message",
+          "body": "Contract fixture only. No message was sent.",
+          "attachmentVersionIds": []
+        },
+        "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "attachments": [],
+        "actionId": null,
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z",
+        "service": "gmail",
+        "format": "email",
+        "action": null
+      }
+    ],
+    "nextBefore": null
+  },
+  "messageDraftPage": {
+    "drafts": [
+      {
+        "id": "10000000-0000-4000-8000-000000000033",
+        "revision": 2,
+        "status": "pending",
+        "source": {
+          "kind": "agent",
+          "agentId": "10000000-0000-4000-8000-000000000001",
+          "threadId": "10000000-0000-4000-8000-000000000002",
+          "runId": "10000000-0000-4000-8000-000000000003",
+          "taskId": null
+        },
+        "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "actionId": null,
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:01.000Z",
+        "subject": "Synthetic reviewed message",
+        "account": "owner@example.invalid",
+        "to": [
+          "owner@example.invalid"
+        ],
+        "excerpt": "Contract fixture only. No message was sent.",
+        "service": "gmail",
+        "format": "email",
+        "action": null
+      }
+    ],
+    "nextBefore": null
+  },
+  "messageReview": {
+    "id": "10000000-0000-4000-8000-000000000034",
+    "draft": {
+      "id": "10000000-0000-4000-8000-000000000033",
+      "revision": 2,
+      "status": "pending",
+      "source": {
+        "kind": "agent",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "taskId": null
+      },
+      "content": {
+        "account": "owner@example.invalid",
+        "to": [
+          "owner@example.invalid"
+        ],
+        "cc": [],
+        "bcc": [],
+        "subject": "Synthetic reviewed message",
+        "body": "Contract fixture only. No message was sent.",
+        "attachmentVersionIds": []
+      },
+      "contentHash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "attachments": [],
+      "actionId": null,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:01.000Z",
+      "service": "gmail",
+      "format": "email",
+      "action": null
+    },
+    "packetHash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "accountRevision": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "expiresAt": 1796256000000,
+    "executor": "owner-approved-gmail",
+    "recipientPolicy": "self-recipient-pilot",
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "service": "gmail",
+    "format": "email"
+  },
+  "draftCatalog": {
+    "services": [
+      {
+        "id": "gmail",
+        "label": "Gmail",
+        "format": "email",
+        "operations": [
+          "prepare",
+          "edit",
+          "review",
+          "approve",
+          "dismiss",
+          "receipt",
+          "verify"
+        ],
+        "recipientPolicy": "self-recipient-pilot"
+      }
+    ],
+    "limits": {
+      "conversationPage": 5,
+      "page": 20
+    }
+  },
+  "notificationPolicy": {
+    "revision": 0,
+    "fields": {
+      "routine": "immediate",
+      "needsInput": true,
+      "digestMinutes": 30,
+      "quiet": {
+        "enabled": false,
+        "start": "22:00",
+        "end": "07:00",
+        "timeZone": "UTC"
+      },
+      "needsInputDuringQuiet": false,
+      "attribution": "companion",
+      "showNames": false
+    },
+    "updatedAt": "2026-11-02T00:00:00.000Z"
+  },
+  "notificationPreview": {
+    "revision": 0,
+    "fields": {
+      "routine": "immediate",
+      "needsInput": true,
+      "digestMinutes": 30,
+      "quiet": {
+        "enabled": false,
+        "start": "22:00",
+        "end": "07:00",
+        "timeZone": "UTC"
+      },
+      "needsInputDuringQuiet": false,
+      "attribution": "companion",
+      "showNames": false
+    },
+    "observedAt": "2026-11-02T00:00:01.000Z",
+    "quietNow": false,
+    "nextRoutineAt": "2026-11-02T00:00:01.000Z",
+    "nextNeedsInputAt": "2026-11-02T00:00:01.000Z",
+    "pending": {
+      "routine": 1,
+      "needsInput": 0
+    }
+  },
+  "noticeBatch": {
+    "id": "10000000-0000-4000-8000-000000000046",
+    "routeRevision": 1,
+    "policyRevision": 0,
+    "category": "routine",
+    "mode": "immediate",
+    "count": 1,
+    "availableCount": 1,
+    "firstSeq": 1,
+    "lastSeq": 1,
+    "createdAt": "2026-11-02T00:00:01.000Z",
+    "state": "ready",
+    "outcome": null,
+    "outcomeAt": null,
+    "displayAgentId": "10000000-0000-4000-8000-000000000001",
+    "displayName": "Fixture Companion",
+    "showNames": false
+  },
+  "noticeNext": {
+    "batch": {
+      "id": "10000000-0000-4000-8000-000000000046",
+      "routeRevision": 1,
+      "policyRevision": 0,
+      "category": "routine",
+      "mode": "immediate",
+      "count": 1,
+      "availableCount": 1,
+      "firstSeq": 1,
+      "lastSeq": 1,
+      "createdAt": "2026-11-02T00:00:01.000Z",
+      "state": "ready",
+      "outcome": null,
+      "outcomeAt": null,
+      "displayAgentId": "10000000-0000-4000-8000-000000000001",
+      "displayName": "Fixture Companion",
+      "showNames": false
+    },
+    "nextCheckAt": null,
+    "serverTime": "2026-11-02T00:00:01.000Z",
+    "policy": {
+      "revision": 0,
+      "fields": {
+        "routine": "immediate",
+        "needsInput": true,
+        "digestMinutes": 30,
+        "quiet": {
+          "enabled": false,
+          "start": "22:00",
+          "end": "07:00",
+          "timeZone": "UTC"
+        },
+        "needsInputDuringQuiet": false,
+        "attribution": "companion",
+        "showNames": false
+      },
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    }
+  },
+  "noticeItems": {
+    "batch": {
+      "id": "10000000-0000-4000-8000-000000000046",
+      "routeRevision": 1,
+      "policyRevision": 0,
+      "category": "routine",
+      "mode": "immediate",
+      "count": 1,
+      "availableCount": 1,
+      "firstSeq": 1,
+      "lastSeq": 1,
+      "createdAt": "2026-11-02T00:00:01.000Z",
+      "state": "ready",
+      "outcome": null,
+      "outcomeAt": null,
+      "displayAgentId": "10000000-0000-4000-8000-000000000001",
+      "displayName": "Fixture Companion",
+      "showNames": false
+    },
+    "items": [
+      {
+        "seq": 1,
+        "kind": "run",
+        "id": "10000000-0000-4000-8000-000000000003",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "category": "routine",
+        "createdAt": "2026-11-02T00:00:01.000Z",
+        "available": true
+      }
+    ],
+    "nextAfter": null
+  },
+  "watchRule": {
+    "id": "10000000-0000-4000-8000-000000000047",
+    "revision": 1,
+    "definitionRevision": 1,
+    "status": "draft",
+    "approvalEpoch": 0,
+    "approvedReviewId": null,
+    "fields": {
+      "title": "Synthetic source rule",
+      "executorId": "10000000-0000-4000-8000-000000000001",
+      "operation": "record",
+      "source": {
+        "account": "fixture@example.invalid",
+        "labelId": "INBOX",
+        "subjectContains": "",
+        "includeBody": false
+      },
+      "cadenceMinutes": 15
+    },
+    "phase": "inactive",
+    "nextAt": null,
+    "lastCheckedAt": null,
+    "baselineAt": null,
+    "gapSince": null,
+    "pending": 0,
+    "observed": 0,
+    "reason": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:00.000Z"
+  },
+  "watchReview": {
+    "id": "10000000-0000-4000-8000-000000000048",
+    "watch": {
+      "id": "10000000-0000-4000-8000-000000000047",
+      "revision": 1,
+      "definitionRevision": 1,
+      "status": "draft",
+      "approvalEpoch": 0,
+      "approvedReviewId": null,
+      "fields": {
+        "title": "Synthetic source rule",
+        "executorId": "10000000-0000-4000-8000-000000000001",
+        "operation": "record",
+        "source": {
+          "account": "fixture@example.invalid",
+          "labelId": "INBOX",
+          "subjectContains": "",
+          "includeBody": false
+        },
+        "cadenceMinutes": 15
+      },
+      "phase": "inactive",
+      "nextAt": null,
+      "lastCheckedAt": null,
+      "baselineAt": null,
+      "gapSince": null,
+      "pending": 0,
+      "observed": 0,
+      "reason": null,
+      "createdAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    "start": "new-only",
+    "executorName": "Fixture Companion",
+    "returnAgentId": "10000000-0000-4000-8000-000000000001",
+    "accountStatus": "configured",
+    "intakeEnabled": false,
+    "blockedReason": "Native intake is disabled in this synthetic installation",
+    "capabilities": [
+      "Native read/record only; no analysis, preparation or send"
+    ],
+    "gap": null,
+    "expiresAt": 1793822400000,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "replayed": false
+  },
+  "watchHistory": {
+    "receipts": [],
+    "nextBefore": null
+  },
+  "watchObservations": {
+    "observations": [],
+    "nextBefore": null
+  },
+  "watchAttention": {
+    "seq": 2,
+    "kind": "watch",
+    "id": "10000000-0000-4000-8000-000000000047",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "category": "needs-input",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "available": true
+  },
+  "watchNoticeItems": {
+    "batch": {
+      "id": "10000000-0000-4000-8000-000000000046",
+      "routeRevision": 1,
+      "policyRevision": 0,
+      "category": "needs-input",
+      "mode": "immediate",
+      "count": 1,
+      "availableCount": 1,
+      "firstSeq": 2,
+      "lastSeq": 2,
+      "createdAt": "2026-11-02T00:00:01.000Z",
+      "state": "ready",
+      "outcome": null,
+      "outcomeAt": null,
+      "displayAgentId": "10000000-0000-4000-8000-000000000001",
+      "displayName": "Fixture Companion",
+      "showNames": false
+    },
+    "items": [
+      {
+        "seq": 2,
+        "kind": "watch",
+        "id": "10000000-0000-4000-8000-000000000047",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "category": "needs-input",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "available": true
+      }
+    ],
+    "nextAfter": null
+  },
+  "analysisWatchRule": {
+    "id": "10000000-0000-4000-8000-000000000049",
+    "revision": 2,
+    "definitionRevision": 1,
+    "status": "active",
+    "approvalEpoch": 1,
+    "approvedReviewId": "10000000-0000-4000-8000-000000000048",
+    "fields": {
+      "title": "Synthetic source rule",
+      "executorId": "10000000-0000-4000-8000-000000000001",
+      "operation": "analyze",
+      "source": {
+        "account": "fixture@example.invalid",
+        "labelId": "INBOX",
+        "subjectContains": "",
+        "includeBody": false
+      },
+      "cadenceMinutes": 15,
+      "analysis": {
+        "brief": "Synthetic owner rule: notify only for a new useful request.",
+        "model": "fixture/model",
+        "thinking": "off",
+        "maxSeconds": 120,
+        "maxToolCalls": 2,
+        "maxOutputTokens": 1024,
+        "maxProviderCalls": 3,
+        "maxContextBytes": 65536,
+        "perHour": 3,
+        "perDay": 12,
+        "dailyOutputTokens": 8192
+      }
+    },
+    "phase": "watching",
+    "nextAt": null,
+    "lastCheckedAt": null,
+    "baselineAt": "2026-11-02T00:00:00.000Z",
+    "gapSince": null,
+    "pending": 0,
+    "observed": 0,
+    "reason": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:00.000Z"
+  },
+  "watchAnalysisRecord": {
+    "id": "10000000-0000-4000-8000-000000000050",
+    "watchId": "10000000-0000-4000-8000-000000000049",
+    "candidateId": "synthetic_message",
+    "definitionRevision": 1,
+    "approvalEpoch": 1,
+    "reviewId": "10000000-0000-4000-8000-000000000048",
+    "taskId": "10000000-0000-4000-8000-000000000008",
+    "runId": "10000000-0000-4000-8000-000000000003",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "status": "attention",
+    "runStatus": "completed",
+    "decision": {
+      "disposition": "notify",
+      "summary": "Synthetic saved watch update."
+    },
+    "draftId": null,
+    "outputReservation": 1024,
+    "accountedTokens": 20,
+    "reason": null,
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  },
+  "watchAnalysisPage": {
+    "items": [
+      {
+        "id": "10000000-0000-4000-8000-000000000050",
+        "watchId": "10000000-0000-4000-8000-000000000049",
+        "candidateId": "synthetic_message",
+        "definitionRevision": 1,
+        "approvalEpoch": 1,
+        "reviewId": "10000000-0000-4000-8000-000000000048",
+        "taskId": "10000000-0000-4000-8000-000000000008",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "threadId": "10000000-0000-4000-8000-000000000009",
+        "executorId": "10000000-0000-4000-8000-000000000001",
+        "status": "attention",
+        "runStatus": "completed",
+        "decision": {
+          "disposition": "notify",
+          "summary": "Synthetic saved watch update."
+        },
+        "draftId": null,
+        "outputReservation": 1024,
+        "accountedTokens": 20,
+        "reason": null,
+        "createdAt": "2026-11-02T00:00:00.000Z"
+      }
+    ],
+    "nextBefore": null,
+    "pending": 0,
+    "waitingReason": null
+  },
+  "watchWorkTask": {
+    "id": "10000000-0000-4000-8000-000000000008",
+    "delegatorId": "10000000-0000-4000-8000-000000000001",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "threadId": "10000000-0000-4000-8000-000000000009",
+    "returnThreadId": "10000000-0000-4000-8000-000000000002",
+    "title": "Synthetic work thread",
+    "brief": "Fixture brief only",
+    "briefTruncated": false,
+    "modelPin": "fixture/model",
+    "thinkingPin": "medium",
+    "maxSeconds": 900,
+    "maxToolCalls": 24,
+    "latestRunId": "10000000-0000-4000-8000-000000000010",
+    "status": "completed",
+    "requestedModel": "fixture/model",
+    "effectiveModel": "fixture/model",
+    "modelReason": "Task model is pinned",
+    "reportStatus": "delivered",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:01.000Z",
+    "watch": {
+      "analysisId": "10000000-0000-4000-8000-000000000050",
+      "watchId": "10000000-0000-4000-8000-000000000049",
+      "quiet": false,
+      "failed": false,
+      "draftId": null,
+      "summary": "Synthetic saved watch update."
+    }
+  },
+  "ruleDraft": {
+    "id": "10000000-0000-4000-8000-000000000051",
+    "kind": "watch",
+    "ruleId": "10000000-0000-4000-8000-000000000047",
+    "title": "Synthetic source rule",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "status": "draft",
+    "revision": 1,
+    "preparedRevision": 1,
+    "sourceAgentId": "10000000-0000-4000-8000-000000000001",
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  },
+  "scheduledRuleDraft": {
+    "id": "10000000-0000-4000-8000-000000000052",
+    "kind": "schedule",
+    "ruleId": "10000000-0000-4000-8000-000000000037",
+    "title": "Synthetic scheduled work",
+    "executorId": "10000000-0000-4000-8000-000000000001",
+    "status": "draft",
+    "revision": 1,
+    "preparedRevision": 1,
+    "sourceAgentId": "10000000-0000-4000-8000-000000000001",
+    "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+    "sourceRunId": "10000000-0000-4000-8000-000000000003",
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  },
+  "ruleDraftPage": {
+    "threadId": "10000000-0000-4000-8000-000000000002",
+    "drafts": [
+      {
+        "id": "10000000-0000-4000-8000-000000000051",
+        "kind": "watch",
+        "ruleId": "10000000-0000-4000-8000-000000000047",
+        "title": "Synthetic source rule",
+        "executorId": "10000000-0000-4000-8000-000000000001",
+        "status": "draft",
+        "revision": 1,
+        "preparedRevision": 1,
+        "sourceAgentId": "10000000-0000-4000-8000-000000000001",
+        "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+        "sourceRunId": "10000000-0000-4000-8000-000000000003",
+        "createdAt": "2026-11-02T00:00:00.000Z"
+      },
+      {
+        "id": "10000000-0000-4000-8000-000000000052",
+        "kind": "schedule",
+        "ruleId": "10000000-0000-4000-8000-000000000037",
+        "title": "Synthetic scheduled work",
+        "executorId": "10000000-0000-4000-8000-000000000001",
+        "status": "draft",
+        "revision": 1,
+        "preparedRevision": 1,
+        "sourceAgentId": "10000000-0000-4000-8000-000000000001",
+        "sourceThreadId": "10000000-0000-4000-8000-000000000002",
+        "sourceRunId": "10000000-0000-4000-8000-000000000003",
+        "createdAt": "2026-11-02T00:00:00.000Z"
+      }
+    ],
+    "nextBefore": null
+  },
+  "companionSetup": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "agent": {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "role": "companion",
+      "parentId": null,
+      "name": "Fixture Companion",
+      "purpose": "Synthetic contract test only",
+      "soul": "",
+      "instructions": "",
+      "appearance": {
+        "mode": "character",
+        "shape": "pebble",
+        "color": "#F4A66A",
+        "face": "quiet"
+      },
+      "model": "fixture/model",
+      "thinking": "medium",
+      "status": "active",
+      "revision": 1,
+      "mainThreadId": "10000000-0000-4000-8000-000000000002"
+    },
+    "required": true,
+    "completedAt": null,
+    "requestKey": null
+  },
+  "completeCompanionSetup": {
+    "requestKey": "10000000-0000-4000-8000-000000000053",
+    "agentId": "10000000-0000-4000-8000-000000000001",
+    "revision": 1,
+    "name": "Peach",
+    "appearance": {
+      "mode": "character",
+      "shape": "peach",
+      "color": "#F4A66A",
+      "face": "quiet",
+      "glasses": "round"
+    }
+  },
+  "serviceStatus": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "instanceId": "10000000-0000-4000-8000-000000000055",
+    "runtime": {
+      "installationId": "10000000-0000-4000-8000-000000000005",
+      "backend": {
+        "releaseId": "10000000-0000-4000-8000-000000000054",
+        "sourceCommit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "manifestSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "stateGeneration": 2
+      },
+      "startedAt": "2026-11-02T00:00:00.000Z",
+      "observedAt": "2026-11-02T00:00:00.000Z",
+      "transport": "app",
+      "work": {
+        "queued": 0,
+        "running": 0,
+        "stopping": 0
+      },
+      "automation": {
+        "activeSchedules": 0,
+        "activeWatches": 0,
+        "sourceIntakeEnabled": false
+      },
+      "notifications": {
+        "enabled": false
+      }
+    },
+    "restart": {
+      "supported": true,
+      "reason": "available"
+    }
+  },
+  "serviceDoctor": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "instanceId": "10000000-0000-4000-8000-000000000055",
+    "observedAt": "2026-11-02T00:00:00.000Z",
+    "cached": false,
+    "checks": [
+      {
+        "id": "sqlite-quick-check",
+        "passed": true
+      },
+      {
+        "id": "foreign-key-check",
+        "passed": true
+      }
+    ]
+  },
+  "restartReview": {
+    "id": "10000000-0000-4000-8000-000000000056",
+    "requestKey": "10000000-0000-4000-8000-000000000057",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "instanceId": "10000000-0000-4000-8000-000000000055",
+    "managerId": "10000000-0000-4000-8000-000000000058",
+    "backend": {
+      "releaseId": "10000000-0000-4000-8000-000000000054",
+      "sourceCommit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "manifestSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "stateGeneration": 2
+    },
+    "work": {
+      "queued": 0,
+      "running": 0,
+      "stopping": 0
+    },
+    "impact": "interrupt-active-retain-queued-v1",
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "expiresAt": "2026-11-02T00:02:00.000Z"
+  },
+  "serviceRestartReceipt": {
+    "id": "10000000-0000-4000-8000-000000000059",
+    "requestKey": "10000000-0000-4000-8000-000000000060",
+    "reviewId": "10000000-0000-4000-8000-000000000056",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "oldInstanceId": "10000000-0000-4000-8000-000000000055",
+    "newInstanceId": "10000000-0000-4000-8000-000000000061",
+    "backend": {
+      "releaseId": "10000000-0000-4000-8000-000000000054",
+      "sourceCommit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "manifestSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "stateGeneration": 2
+    },
+    "status": "completed",
+    "reason": null,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "updatedAt": "2026-11-02T00:00:00.000Z"
+  },
+  "telegramChannel": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "configured": false,
+    "bindingId": null,
+    "botId": null,
+    "state": "not-configured",
+    "polling": false,
+    "defaultAgentId": "10000000-0000-4000-8000-000000000001",
+    "defaultThreadId": "10000000-0000-4000-8000-000000000002",
+    "pendingInputs": 0,
+    "pendingDeliveries": 0,
+    "uncertainDeliveries": 0,
+    "blockedDeliveries": 0,
+    "capabilities": [],
+    "limits": {
+      "updates": 10000,
+      "pending": 64,
+      "batch": 16,
+      "outbox": 10000,
+      "page": 50,
+      "deliveryAttempts": 3
+    }
+  },
+  "telegramInputs": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "items": [
+      {
+        "id": "10000000-0000-4000-8000-000000000062",
+        "updateId": 1001,
+        "messageId": 1,
+        "replyToMessageId": null,
+        "kind": "message",
+        "status": "admitted",
+        "agentId": "10000000-0000-4000-8000-000000000001",
+        "threadId": "10000000-0000-4000-8000-000000000002",
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "text": "Synthetic Telegram input",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "reason": null,
+        "control": null
+      }
+    ],
+    "nextBefore": null,
+    "redaction": "known-patterns-and-current-keys"
+  },
+  "telegramDeliveries": {
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "items": [
+      {
+        "id": "10000000-0000-4000-8000-000000000063",
+        "source": {
+          "kind": "run",
+          "id": "10000000-0000-4000-8000-000000000003"
+        },
+        "runId": "10000000-0000-4000-8000-000000000003",
+        "part": 0,
+        "status": "sent",
+        "messageId": 1001,
+        "attempts": 1,
+        "retryAt": null,
+        "reason": null,
+        "bodySha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "createdAt": "2026-11-02T00:00:00.000Z",
+        "updatedAt": "2026-11-02T00:00:00.000Z"
+      }
+    ],
+    "nextBefore": null
+  },
+  "telegramControlReview": {
+    "id": "10000000-0000-4000-8000-000000000066",
+    "requestKey": "10000000-0000-4000-8000-000000000065",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "bindingId": "10000000-0000-4000-8000-000000000064",
+    "deliveryId": "10000000-0000-4000-8000-000000000063",
+    "action": "retry-part",
+    "part": 0,
+    "status": "uncertain",
+    "bodyHtml": "<b>Fixture Companion</b>\nSaved synthetic reply.",
+    "bodySha256": "90e3be5d1c4960b5413f1a4948dfefa4daf04f55899750752a03aafc8e52dfc0",
+    "remainingParts": 2,
+    "requiresDuplicateAcknowledgement": true,
+    "createdAt": "2026-11-02T00:00:00.000Z",
+    "expiresAt": "2026-11-02T00:02:00.000Z"
+  },
+  "telegramControlReceipt": {
+    "id": "10000000-0000-4000-8000-000000000067",
+    "requestKey": "10000000-0000-4000-8000-000000000068",
+    "reviewId": "10000000-0000-4000-8000-000000000066",
+    "installationId": "10000000-0000-4000-8000-000000000005",
+    "bindingId": "10000000-0000-4000-8000-000000000064",
+    "deliveryId": "10000000-0000-4000-8000-000000000063",
+    "action": "retry-part",
+    "outcome": "retry-queued",
+    "affectedParts": 1,
+    "createdAt": "2026-11-02T00:00:00.000Z"
+  }
+}
